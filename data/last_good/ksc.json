@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-01 09:11",
+ "saved_at": "2026-12-02 09:12",
  "rows": [
   {
    "source": "ksc",
@@ -160,58 +160,6 @@
     "end": "2026-08-31"
    },
    "summary": "슈퍼컴퓨터 5호기 초고성능컴퓨팅 기반 RnD 혁신지원 프로그램(2025년 3차) 공고",
-   "attachments": []
-  },
-  {
-   "source": "ksc",
-   "source_label": "국가슈퍼컴퓨팅센터(KSC)",
-   "org": "KISTI 국가슈퍼컴퓨팅본부",
-   "uid": "ksc-121",
-   "title": "슈퍼컴퓨터 5호기 초고성능컴퓨팅 기반 RnD 혁신지원 프로그램(2025년 2차) 공고",
-   "program": "국가슈퍼컴퓨팅센터(KSC)",
-   "url": "https://www.ksc.re.kr/notice/gjsh/gjsh/view?gjshkey=121",
-   "posted": "2025-02-28",
-   "apply_start": "2025-03-04T12:00",
-   "apply_end": "2025-03-18",
-   "closed_hint": false,
-   "audience": "user",
-   "gpu_models": [],
-   "unknown_models": [],
-   "gpu_specs": [],
-   "scale": [],
-   "cost": [],
-   "usage_period": {
-    "text": "♦지원 기간: 2025년 5월 2일 ~ 2026년 5월 1일",
-    "start": "2025-05-02",
-    "end": "2026-05-01"
-   },
-   "summary": "슈퍼컴퓨터 5호기 초고성능컴퓨팅 기반 RnD 혁신지원 프로그램(2025년 2차) 공고",
-   "attachments": []
-  },
-  {
-   "source": "ksc",
-   "source_label": "국가슈퍼컴퓨팅센터(KSC)",
-   "org": "KISTI 국가슈퍼컴퓨팅본부",
-   "uid": "ksc-120",
-   "title": "[안내] 2025년 GPU 기반 최적병렬화 공모",
-   "program": "국가슈퍼컴퓨팅센터(KSC)",
-   "url": "https://www.ksc.re.kr/notice/gjsh/gjsh/view?gjshkey=120",
-   "posted": "2025-02-05",
-   "apply_start": "2025-03-06",
-   "apply_end": "2025-03-19",
-   "closed_hint": false,
-   "audience": "user",
-   "gpu_models": [],
-   "unknown_models": [],
-   "gpu_specs": [],
-   "scale": [],
-   "cost": [],
-   "usage_period": {
-    "text": ">> 지원기간: 2025/04/01 ~ 2025/11/30",
-    "start": "2025-04-01",
-    "end": "2025-11-30"
-   },
-   "summary": "국가슈퍼컴퓨팅본부에서는 KISTI 슈퍼컴퓨터 사용자지원 정책에 따라 계산과학/공학 분야의 연구를 위해 대규모 병렬 계산 또는 첨단 계산 기법을 필요로 하는 슈퍼컴퓨터 사용자들을 지원하고 있습니다.",
    "attachments": []
   }
  ]
