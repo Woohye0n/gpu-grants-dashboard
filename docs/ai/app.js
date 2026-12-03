@@ -275,8 +275,9 @@ function limitResetsHTML(c) {
   }
   const kind = (g) => ((g.clears || []).includes("seven_day") ? "주간 전체" : "Fable");
   const day = (s) => (s ? new Date(Date.parse(s) + 9 * 3600 * 1000).toISOString().slice(0, 16).replace("T", " ") : "—");
-  const grants = (r.grants || []).filter((g) => g.status == null || g.status === "available" || g.resets_left > 0
-    || (g.ends_at && Date.parse(g.ends_at) > Date.now()));
+  // 다 쓴 리셋권(남은 횟수 0)과 기한이 지난 리셋권은 숨긴다.
+  const grants = (r.grants || []).filter((g) => (g.resets_left == null ? g.status == null || g.status === "available" : g.resets_left > 0)
+    && !(g.ends_at && Date.parse(g.ends_at) <= Date.now()));
   const items = grants.map((g) => `<span class="chip" data-tip="${esc(g.label || g.id)}">${kind(g)} ${g.resets_left}/${g.resets_total}회 · ${day(g.ends_at)}까지${
     g.paused ? " · 일시정지" : g.usable_now === false ? " · 지금 사용 불가" : ""}</span>`).join(" ");
   return `<div class="credits" data-tip="Anthropic 이 지급한 사용량 리셋권입니다. 쓰면 표시된 주간 한도가 바로 비워집니다. 기한은 한국 시각.">
