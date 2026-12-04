@@ -1,6 +1,6 @@
 window.GPU_GRANTS = {
- "generated_at": "2026-12-03T09:10+09:00",
- "generated_at_kst": "2026-12-03 09:10",
+ "generated_at": "2026-12-04T09:10+09:00",
+ "generated_at_kst": "2026-12-04 09:10",
  "timezone": "Asia/Seoul (KST)",
  "sources": [
   {
@@ -168,7 +168,7 @@ window.GPU_GRANTS = {
    ],
    "also_on": [],
    "status": "open",
-   "dday": 1,
+   "dday": 0,
    "closing_soon": true
   },
   {
@@ -485,23 +485,23 @@ window.GPU_GRANTS = {
     },
     {
      "name": "(붙임1) 「첨단 GPU 활용 지원 사업」사용자 모집(26-1차) 공고문(산업계 대상).hwp",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=wl0d1uBk0xQJwzbkfBwY8w==&fileTy=ATTACH&fileNo=2IU3G2qCEvGo3jZ8oKwObg=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=6KqxY*0H^^mY8dz8axd8Qg==&fileTy=ATTACH&fileNo=C32acj^^NCQdjsgXs9PlnQ=="
     },
     {
      "name": "(붙임2) 「첨단 GPU 활용 지원 사업」 사용자 모집(26-1차) 공모 안내서(산업계 대상).hwp",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=WeDaukZTbmJkDxj7jCTqww==&fileTy=ATTACH&fileNo=cFq7ybqW0DpCIrOR35J41Q=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=fIVyfIix4u*Vt*56Wc9Txw==&fileTy=ATTACH&fileNo=4rPy1B21xG*wI0TCuR2fWA=="
     },
     {
      "name": "(붙임3) 「첨단 GPU 활용 지원 사업」 사업수행계획서(산업계 대상).hwp",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=poDI7RRtpKK24UGK0X09Og==&fileTy=ATTACH&fileNo=tXqLy8W62at^v2ps^a1tOA=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=KyNmMV8QyZq3ZOGXwZ6jnA==&fileTy=ATTACH&fileNo=qOOV2upM5UkqefQ66BarKQ=="
     },
     {
      "name": "(붙임4) 「첨단 GPU 활용 지원 사업」 제출 서류.hwp",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=3udCXbSfFuvjX2CqbYp6Gw==&fileTy=ATTACH&fileNo=GRRgtr5TfKRVeNYE*aD3Qw=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=tRIvz8n4qLP0bUTxn3cdzg==&fileTy=ATTACH&fileNo=sk8bh3orhOTikiucCRzc^Q=="
     },
     {
      "name": "(붙임5) 관련 규정.Zip",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=WitysDy5^o1SejeKT3PzLA==&fileTy=ATTACH&fileNo=yACtionAEaaOGXjALq36RQ=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=SfDb11twnllMfvs^B9S^vw==&fileTy=ATTACH&fileNo=aBrXZxSmjqDP4Oo*Ixo4yQ=="
     }
    ],
    "links": [
@@ -559,23 +559,23 @@ window.GPU_GRANTS = {
    "attachments": [
     {
      "name": "붙임1. 2026년 AI컴퓨팅자원 활용기반 강화사업(GPU확보구축운용지원) 공고문.hwp",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=rSNkRyFB0tkoWnuZz7DSwA==&fileTy=ATTACH&fileNo=9n5uB0sxehbCfpH*GByFCg=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=Vg7CAbFMIHc^88qY7CxcFA==&fileTy=ATTACH&fileNo=JYEoIqz8cI2Z0OV^L9ku*g=="
     },
     {
      "name": "붙임2. 2026년 AI컴퓨팅자원 활용기반 강화사업(GPU확보구축운용지원) 공모안내서.hwp",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=SfFZl**WP83njsJdwatNsQ==&fileTy=ATTACH&fileNo=t178DIPrFznC6KDcNB9uyg=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=EZFcUQ^L8dABclqLKNzPPw==&fileTy=ATTACH&fileNo=56zndboD2q1DkmQ5T5*LNQ=="
     },
     {
      "name": "붙임3. 수행계획서 및 제출서류 양식.zip",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=kbdsIYOh7QCix8au2Vna*w==&fileTy=ATTACH&fileNo=8U3smsMEB8FYqWvYNafjKA=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=S^L3AxggkfeAOSLjEdze6Q==&fileTy=ATTACH&fileNo=WLnYkOVz4TEUNy9usDb4Hw=="
     },
     {
      "name": "붙임4. 관련 규정.zip",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=hGel5y7WlXA26eQTcBAYEQ==&fileTy=ATTACH&fileNo=Pmf8Q8AaWvId2SopBsTtSQ=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=8ngzWQYo9QU8cLS3FfKvWQ==&fileTy=ATTACH&fileNo=IuunFqllqA4X9TlHd667lw=="
     },
     {
      "name": "붙임5. 외부사용자 메뉴얼(NXT시스템-회원가입, 접수).zip",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=ke3GCo*aWzHjrA1*PpdH9g==&fileTy=ATTACH&fileNo=FP*RTAwECwpfir*Bc5XmDQ=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=HsvafszQ2GZZmF3ZcCjgBg==&fileTy=ATTACH&fileNo=VintFn5NEtiO46EDOgVlLQ=="
     }
    ],
    "links": [
@@ -688,43 +688,43 @@ window.GPU_GRANTS = {
    "attachments": [
     {
      "name": "(사업공고) 2026년 고성능컴퓨팅지원 공급사 모집공고문.hwpx",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=hnOJTQ^PrwnDi^NWDV6odQ==&fileTy=ATTACH&fileNo=wKjL825LfAJT6PLJcV1M8g=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=OzZEnTGdoOl*hKUHJgNjAA==&fileTy=ATTACH&fileNo=7tTquiEfkkt7**BHWq6gVA=="
     },
     {
      "name": "[붙임1-1, 2-1] 2026년 고성능컴퓨팅지원 공급사 공고안내서(최종).hwpx",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=l6p7iMpcKsXhfZudwcz4*Q==&fileTy=ATTACH&fileNo=Vu3aanmWSK1650MIklzYRg=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=6HKwHwCEelNnplLYQyc28Q==&fileTy=ATTACH&fileNo=*sL9lgI*ZXpAL4nqCgHv7w=="
     },
     {
      "name": "[붙임1-2] 2026년 고성능 컴퓨팅 자원 지원 사업 공급자 신청서.hwp",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=V^PyMbLq8pZY8nf1fJ0*mQ==&fileTy=ATTACH&fileNo=^p^BqxMqAwydD2IBUw30VQ=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=VasvCujUFLlkqW46VYjv4g==&fileTy=ATTACH&fileNo=gPpzMsm7f^QbHuH6tTpJow=="
     },
     {
      "name": "[붙임1-3] 평가항목 참조표(고성능컴퓨팅자원지원사업).hwp",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=8IXvezT5oV0vM9hPfpFGIQ==&fileTy=ATTACH&fileNo=2UXtTVFDTtkjk7zxTHSZpA=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=eOrWFX6aWi1bSkQGsTiHnw==&fileTy=ATTACH&fileNo=jdDMKJos5FYrNZf6PElckA=="
     },
     {
      "name": "[붙임1-4] 공급사 AI가속기 현황 자료(고성능컴퓨팅 지원사업)_v2.xlsx",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=xAf3xlzAM26h0hZbG5mBKg==&fileTy=ATTACH&fileNo=mxkMb9vYCRtiqDwZo3jjTw=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=bDrFW6Si0QsyBe2rtI0LUw==&fileTy=ATTACH&fileNo=O0GGk9ALTr2TXwOlzrPAHg=="
     },
     {
      "name": "[붙임2-2] 2026년 국산 AI 반도체 활용 사업 공급자 신청서.hwp",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=yqpRYn3ugstqKXFHX0ySLg==&fileTy=ATTACH&fileNo=3F4LzDpuD1XrKx7NlJ6XOQ=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=UaWdvXuShQdm5L7gwe9mpw==&fileTy=ATTACH&fileNo=0j27BG^JCS*95NoJoEpgeg=="
     },
     {
      "name": "[붙임2-3] 평가항목 참조표(국산AI반도체활용사업).hwp",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=^pzFavWTz^kjncNxTmS8*Q==&fileTy=ATTACH&fileNo=BqKR20jGIwOth4JqdnIoAg=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=DI5vn7G9Fc0U3lXWjzGaXQ==&fileTy=ATTACH&fileNo=UCnMnU6PzBL7jFfvmhPhvg=="
     },
     {
      "name": "[붙임2-4] 기술지원 확약서.hwp",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=eWX3xI1T2orSWQ2YMpsDNQ==&fileTy=ATTACH&fileNo=qjDalRUHsRybdmeNFBeFJw=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=bQafXBZYIDCS936QnsOf8Q==&fileTy=ATTACH&fileNo=nX*BCECEEwamaUCV52YczQ=="
     },
     {
      "name": "[붙임2-5] AI 반도체 설치 확인서.hwp",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=SyyuRGYiqfKCcOZUK2csRg==&fileTy=ATTACH&fileNo=skDYLwqbDMNU4TOsLRuZRA=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=fiG6otbDGybWWVkakw2zOw==&fileTy=ATTACH&fileNo=kuzq3ClQLorNXob1gmA*TQ=="
     },
     {
      "name": "[붙임2-9] 공급사 AI가속기 현황 자료(국산 AI반도체 활용사업)_v2.xlsx",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=3Dm4v2KFmvKqqbDiXSfusA==&fileTy=ATTACH&fileNo=SiDN7cvkAVIgH34uZkkUDQ=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=ZPnFw*1zG5Yc3PWZE8^r3A==&fileTy=ATTACH&fileNo=*GZSqJFzwZY5UNj*1lYJCA=="
     }
    ],
    "links": [
@@ -844,23 +844,23 @@ window.GPU_GRANTS = {
    "attachments": [
     {
      "name": "붙임 1. 2026년 고성능 컴퓨팅 지원 사용자 모집 공고(제2026-0365호).hwpx",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=LIO5K3KOQ^Z^M8FfxrpMbA==&fileTy=ATTACH&fileNo=i1AYoLvG*3tGkXne9LuyMQ=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=CRxbgC2IrKDm42H0kw7r4A==&fileTy=ATTACH&fileNo=fXpMLtqGQb5pNgRvIrLDgA=="
     },
     {
      "name": "[모집안내문] 2026년 고성능컴퓨팅 지원사업(GPU) 사용자 모집 공모안내서.hwpx",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=qKYlg2L1Ou8CxoB5zYfnfg==&fileTy=ATTACH&fileNo=LC5euFnglbG78qE0na1*Bw=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=lTZNSUBZwuegeGrpNXusKQ==&fileTy=ATTACH&fileNo=I73oRNc*SoUss6M^MUrwbA=="
     },
     {
      "name": "[모집안내문] 붙임1. 2026년 고성능컴퓨팅 지원사업(NPU) 사용자 모집 공모안내서.hwpx",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=HsqOEK3YE^5YuuPTGj5wXA==&fileTy=ATTACH&fileNo=70Fll6MhmoP2yZ6znRi2Hg=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=Krslxl0ATpNsW1ffAsGRHQ==&fileTy=ATTACH&fileNo=DWBR2fwzrJolcTzs52Fs1Q=="
     },
     {
      "name": "붙임 2. 2026년 고성능컴퓨팅지원(GPU) 사용자 모집안내서(제출서류포함).zip",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=EoV1gqIEwY73gBVRnuj1jA==&fileTy=ATTACH&fileNo=CF0iRQeVCwqqhIfm4tKY8Q=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=81NNG5KadxkDu9X7xmnEMQ==&fileTy=ATTACH&fileNo=B5OAyLuC3cWjx2eL6Yi*Ew=="
     },
     {
      "name": "붙임 3. 2026년 고성능컴퓨팅지원(NPU_국산AI반도체활용사업) 사용자 모집안내서(제출서류포함).zip",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=IPOMf7YGwcy*MK0sK9nLSA==&fileTy=ATTACH&fileNo=w08sQ*Hla76XjcWyMJZKSw=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=2wR377V3GBtsKvxYBWyuEA==&fileTy=ATTACH&fileNo=BSIOxH3ByqzK7cFYD7iDMw=="
     }
    ],
    "links": [
@@ -981,27 +981,27 @@ window.GPU_GRANTS = {
    "attachments": [
     {
      "name": "[모집안내문] 2026년 고성능컴퓨팅 지원사업(GPU) 사용자 추가모집 공모안내서.hwpx",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=LQbJV6iN^COBdmX0gY0OVA==&fileTy=ATTACH&fileNo=Vam71ic^tf8gLENQePqcwA=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=oO1wJZYS6dHQHS7osfvd7w==&fileTy=ATTACH&fileNo=i566UDO9xCTApC8u2YB02w=="
     },
     {
      "name": "붙임2. 2026년 고성능 컴퓨팅 지원(GPU) 사용자(추가모집) 이용신청서 및 현황표.zip",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=fT6CMC3Eho7sD3Y^IN^Odw==&fileTy=ATTACH&fileNo=EbctUkcUm7xXiUKiw3EqKw=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=id6AIl98fL6BBY8LbqJufQ==&fileTy=ATTACH&fileNo=WGrKwY6JVrMCP8^U4c4vPw=="
     },
     {
      "name": "붙임3. 2026년 고성능 컴퓨팅 지원(NPU) 사용자(추가모집) 이용신청서 및 현황표.zip",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=HcrMFcb^mpAqs9Y8bQPkeQ==&fileTy=ATTACH&fileNo=kTbb03YqV*tT9ZmOCFt6GA=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=bWe5VDt2zZaJOshYHqPYQw==&fileTy=ATTACH&fileNo=PJFpzZQeMnujYkXuQJUFNw=="
     },
     {
      "name": "붙임1. 2026년 고성능 컴퓨팅 지원 사용자 추가 모집 공고(제2026-0654호).hwpx",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=qUeb5WYBBsgQwdYEUKfLIw==&fileTy=ATTACH&fileNo=TqmrV^nOI6s2IFf7dAjIPA=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=MoDNTQ2AW3AWeGbPCKdX0g==&fileTy=ATTACH&fileNo=wq*WwlUgL0B4yYAL*TPKkQ=="
     },
     {
      "name": "고성능컴퓨팅 지원사업 사업관리시스템 메뉴얼.pdf",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=rrVAB6DX7HpM0XMYICaZCw==&fileTy=ATTACH&fileNo=RtlzdQ54MKGwFicNKZraPg=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=wLiRgVu02ya2sA7yrsajhg==&fileTy=ATTACH&fileNo=Rab6wa*ir940sses8sk^7Q=="
     },
     {
      "name": "[모집안내문] 2026년 고성능컴퓨팅 지원사업(NPU) 사용자 추가모집 공모안내서.hwpx",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=QpZgppqZrqh0lzjLWdLS1g==&fileTy=ATTACH&fileNo=NX5^3OBiSqCjfvf*Ybnw4Q=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=qNJG8Fyib6tn5vqXV0zwvA==&fileTy=ATTACH&fileNo=pv^VUuLSm8BFLbyT^mAMfw=="
     }
    ],
    "links": [
@@ -1092,23 +1092,23 @@ window.GPU_GRANTS = {
     },
     {
      "name": "(붙임1) 「첨단 GPU 활용 지원 사업」사용자 수시모집 공고문(산학연 대상).hwp",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=xgxcB*vP37yH2YpRJsBpWQ==&fileTy=ATTACH&fileNo=kk91owB3mb88Dz51QibSGQ=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=n1JLkJq1FYYpY0z0CA4vAw==&fileTy=ATTACH&fileNo=EWyc8T4q*nk^3IehDq5fEw=="
     },
     {
      "name": "(붙임2) 「첨단 GPU 활용 지원 사업」 사용자 수시모집 공고 안내서(산학연 대상).hwp",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=5L0NYmH51VNMGNux6WG2UA==&fileTy=ATTACH&fileNo=URFdZ^80^1HstSppH1dYEA=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=Ms*t2bxilBcquunUnRLtbA==&fileTy=ATTACH&fileNo=VR^39*3xo3mjkJur8LGmew=="
     },
     {
      "name": "(붙임3) 「첨단 GPU 활용 지원 사업」 사업수행계획서(산학연 대상).hwp",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=IBWoeW*2vV8R9GCRYnEBnA==&fileTy=ATTACH&fileNo=Qb6lkLfRiWDsGsVyEvTCiw=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=SQ3NQqOZMpbtzhtocUP9hw==&fileTy=ATTACH&fileNo=THhxWBPktQKtqzjAWw8ZRg=="
     },
     {
      "name": "(붙임4) 「첨단 GPU 활용 지원 사업」 제출 서류.hwp",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=Cw5yIz31S91ezQQcBpAsZA==&fileTy=ATTACH&fileNo=0pHT0RUAiDGio6Yl1ij7fw=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=LFwXoMjcnIXSgwnMucsU^Q==&fileTy=ATTACH&fileNo=r7gTtJR^H*DGbIByYZrjkw=="
     },
     {
      "name": "(붙임5) 관련 규정.Zip",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=Ean8^onI*albaPSvaGoPgw==&fileTy=ATTACH&fileNo=wJ5W3c3ZKufC2iTt8mH9gQ=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=QrPMGNCKLnjHaKHP*12FLQ==&fileTy=ATTACH&fileNo=KEUfH63CBXJ1TYXy0nFV*g=="
     }
    ],
    "links": [
@@ -1242,7 +1242,7 @@ window.GPU_GRANTS = {
     },
     {
      "name": "(붙임) 「첨단 GPU 활용 지원 사업」 베타서비스 참여자 모집 공고문.hwpx",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=p9GewI1nnGwYjyfqJM4dTQ==&fileTy=ATTACH&fileNo=CvJd1IEkzwEiUNdqOcZSBA=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=7Rpt4Pt97cEZPSb5DramQg==&fileTy=ATTACH&fileNo=dCwJX^dINwXhfQEOYHNstw=="
     }
    ],
    "links": [
@@ -1319,7 +1319,7 @@ window.GPU_GRANTS = {
     },
     {
      "name": "2026년 「첨단 GPU 활용 지원 사업」 베타서비스 참여자 모집 공고문.hwpx",
-     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=nOS388Cj1jhOn6V^JyBYug==&fileTy=ATTACH&fileNo=M89q55o8pofPm6KX6b3FNg=="
+     "url": "https://www.nipa.kr/comm/getFile?srvcId=BBSTY1&upperNo=blcUrVymAJXf*XpZPxNVGg==&fileTy=ATTACH&fileNo=FZYjs2K56NeaKft^eWiKrQ=="
     }
    ],
    "links": [
