@@ -252,6 +252,22 @@
         "owner": "woohyeon",
         "host": "gpu-2-0",
         "note": "임시(2026-10-08): 이 서버는 지금 woohyeon 만 쓴다. 이름 규칙에 안 걸린 세션만 받도록 맨 뒤에 둔다. 다른 사람이 쓰기 시작하면 지울 것."
+      },
+      {
+        "owner": "dogeun",
+        "host": "ADS-A100",
+        "cwd_glob": "/tmp/claude-1006/*"
+      },
+      {
+        "owner": "yunseok",
+        "host": "kakao-b200-1",
+        "provider": "codex",
+        "cwd_glob": "/home/jovyan/Documents/Codex/*/linear-diffusion*"
+      },
+      {
+        "owner": "yunseok",
+        "host": "ADS-A100",
+        "cwd_glob": "/var/tmp/linear-diffusion*"
       }
     ],
     "sessions": {
@@ -262,7 +278,10 @@
       "86184fcc-5c35-449e-9977-78a710947cb7": "dogeun",
       "77b91a50-679d-43dd-a0fe-3ba177607369": "dogeun",
       "01a0f61f-1e6a-7753-9109-0dba1b346420": "csjihwanh",
-      "01a0f61d-46f4-7303-a336-d84538eccb09": "csjihwanh"
+      "01a0f61d-46f4-7303-a336-d84538eccb09": "csjihwanh",
+      "58450a89-8590-47e2-9706-82097a89c29c": "dogeun",
+      "fe7ab652-7b75-4d3e-9073-27a45436b859": "dogeun",
+      "0533d6f1-6d6a-4042-b18f-a3354446f67e": "dogeun"
     }
   },
   "alerts": {
