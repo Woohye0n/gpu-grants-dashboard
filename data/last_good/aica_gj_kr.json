@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-10 09:11",
+ "saved_at": "2026-12-11 09:11",
  "rows": [
   {
    "source": "aica_gj_kr",
@@ -158,10 +158,10 @@
    "source": "aica_gj_kr",
    "source_label": "인공지능산업융합사업단(AICA)",
    "org": "광주광역시 · AICA",
-   "uid": "aica_gj_kr-httpswwwaica-gjkrsubphpPID0201page2categ",
+   "uid": "aica_gj_kr-httpswwwaica-gjkrsubphpPID0201page3categ",
    "title": "2026년 국가 AI데이터센터 고도화 사업 이용자 추가모집(상시3차) 공고",
    "program": "인공지능산업융합사업단(AICA)",
-   "url": "https://www.aica-gj.kr/sub.php?PID=0201&page=2&category=&searchText=&searchType=&action=Read&idx=2883",
+   "url": "https://www.aica-gj.kr/sub.php?PID=0201&page=3&category=&searchText=&searchType=&action=Read&idx=2883",
    "posted": "2026-07-20",
    "apply_start": "2026-07-16",
    "apply_end": "2026-08-05",
@@ -359,84 +359,6 @@
     {
      "name": "1. [공고문] 2026년 AI 데이터센터 서비스 하반기 이용자 정기모집 공고문.pdf",
      "url": "https://www.aica-gj.kr/mod/board/boardDownload.php?fileIdx=2046&boardNo=business"
-    }
-   ]
-  },
-  {
-   "source": "aica_gj_kr",
-   "source_label": "인공지능산업융합사업단(AICA)",
-   "org": "광주광역시 · AICA",
-   "uid": "aica_gj_kr-httpswwwaica-gjkrsubphpPID0201page3categ",
-   "title": "2026년 국가 AI데이터센터 고도화 사업 이용자 정기모집 공고",
-   "program": "인공지능산업융합사업단(AICA)",
-   "url": "https://www.aica-gj.kr/sub.php?PID=0201&page=3&category=&searchText=&searchType=&action=Read&idx=2829",
-   "posted": "2026-04-01",
-   "apply_start": "2026-04-01",
-   "apply_end": "2026-04-22",
-   "closed_hint": false,
-   "audience": "user",
-   "gpu_models": [
-    "H100",
-    "B200",
-    "B300",
-    "H200"
-   ],
-   "unknown_models": [],
-   "gpu_specs": [
-    {
-     "model": "B200",
-     "qty": "➀ (기본자원) 가속기 1식 및 스토리지(기본 10TB)제공",
-     "qty_tokens": "1식",
-     "vram": "",
-     "line": "※ 정부예산, 공급사선정결과등에따라자원타입(예, B200→B300) 및지원건수는변동 — ➀ (기본자원) 가속기 1식 및 스토리지(기본 10TB)제공"
-    },
-    {
-     "model": "B300",
-     "qty": "➀ (기본자원) 가속기 1식 및 스토리지(기본 10TB)제공",
-     "qty_tokens": "1식",
-     "vram": "",
-     "line": "※ 정부예산, 공급사선정결과등에따라자원타입(예, B200→B300) 및지원건수는변동 — ➀ (기본자원) 가속기 1식 및 스토리지(기본 10TB)제공"
-    },
-    {
-     "model": "B200",
-     "qty": "2트랙 8장 고정 및 동적할당",
-     "qty_tokens": "8장",
-     "vram": "",
-     "line": "B200 — 2트랙 8장 고정 및 동적할당"
-    },
-    {
-     "model": "H100",
-     "qty": "8장",
-     "qty_tokens": "8장",
-     "vram": "",
-     "line": "1트랙 H100 8장 고정 및 동적할당"
-    }
-   ],
-   "scale": [],
-   "cost": [
-    {
-     "audience": "",
-     "text": "1트랙 H100 40만원/1장 20만원/1장"
-    },
-    {
-     "audience": "",
-     "text": "2트랙 B200 또는 B300 80만원/1장 40만원/1장 최대 6PF"
-    },
-    {
-     "audience": "",
-     "text": "3트랙 HPC (1~6PF) 40만원/1장 20만원/1장 H100 기준"
-    }
-   ],
-   "usage_period": {
-    "text": "o (지원기간) 협약체결일 ~ ’26. 12월(또는 예산소진시까지) ※ 트랙별상이",
-    "start": null,
-    "end": null
-   },
-   "summary": "인공지능산업융합사업단(AICA)에서는 인공지능 연구·개발·서비스에 특화된 고성능 GPU를 활용할 이용자 모집을 추진하오니 관심 있는 분들의 많은 지원 바랍니다.",
-   "attachments": [
-    {
-     "name": "[공고문] 2026년 국가 AI데이터센터 고도화 사업 이용자 정기모집 공고문.pdf",
-     "url": "https://www.aica-gj.kr/mod/board/boardDownload.php?fileIdx=2029&boardNo=business"
     }
    ]
   }
