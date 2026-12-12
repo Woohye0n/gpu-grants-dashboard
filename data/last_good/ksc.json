@@ -1,6 +1,36 @@
 {
- "saved_at": "2026-12-11 09:11",
+ "saved_at": "2026-12-12 09:11",
  "rows": [
+  {
+   "source": "ksc",
+   "source_label": "국가슈퍼컴퓨팅센터(KSC)",
+   "org": "KISTI 국가슈퍼컴퓨팅본부",
+   "uid": "ksc-158",
+   "title": "국가슈퍼컴퓨터 6호기 「한강(Hangang)」 정식 서비스 개시 안내",
+   "program": "국가슈퍼컴퓨팅센터(KSC)",
+   "url": "https://www.ksc.re.kr/notice/gjsh/gjsh/view?gjshkey=158",
+   "posted": "2026-12-11",
+   "apply_start": null,
+   "apply_end": null,
+   "closed_hint": false,
+   "audience": "user",
+   "gpu_models": [
+    "H200",
+    "V100",
+    "GH200"
+   ],
+   "unknown_models": [],
+   "gpu_specs": [],
+   "scale": [],
+   "cost": [],
+   "usage_period": {
+    "text": "",
+    "start": null,
+    "end": null
+   },
+   "summary": "국가슈퍼컴퓨터 6호기 「한강(HANGANG)」이 베타 서비스 운영과 정식 서비스 준비를 마치고, 아래와 같이 정식 서비스를 시작합니다.",
+   "attachments": []
+  },
   {
    "source": "ksc",
    "source_label": "국가슈퍼컴퓨팅센터(KSC)",
