@@ -44,8 +44,9 @@
     no_reset_time: "리셋 시각 모름",
     usage_unknown: "그 시점 사용률 모름",
     fast_effort_unknown: "fast 인데 effort 기록 없음",
+    thread_owner_unknown: "스레드 수 초과지만 사용자 미분류",
   };
-  const POLICY_RULE = { model: "금지 모델", fast: "fast" };
+  const POLICY_RULE = { model: "금지 모델", fast: "fast", thread: "스레드 수 초과" };
   const RESET_SOURCE = { auto: "자동", manual: "직접 입력", estimated: "7일 주기 추정" };
 
   const H = {
@@ -444,7 +445,7 @@
         <div class="hx-kpi"><span class="hx-big">${u.turns.toLocaleString()}</span><span>턴 판정 불가</span><em>근거가 없어 위반으로 세지 않음</em></div>
         <div class="hx-kpi"><span class="hx-big">${a.turns.toLocaleString()}</span><span>턴 완화로 허용</span><em>리셋 전 완화 구간의 사용</em></div>
       </div>
-      <div class="hint">fast 는 effort ${esc(st.fast_allowed_efforts.join(", "))} 일 때만 허용, ${esc(st.banned_models.join(", "))} 금지.
+      <div class="hint">fast 는 effort ${esc(st.fast_allowed_efforts.join(", "))} 일 때만 허용, ${esc(st.banned_models.join(", "))} 금지${(st.thread_limits || []).length ? ", " + (st.thread_limits || []).map((t) => `${esc(t.model)} 는 인당 동시에 ${esc(t.threads)}스레드까지`).join(", ") : ""}.
         리셋 ${esc(st.relax_hours)}시간 전이고 주간 사용률 ${esc(st.relax_below)}% 미만이면 모두 해제됩니다.
         판정 시작 ${esc(p.from)} · ${esc(kstTime(p.generated_at))} 기준 (한국 시각)</div>
       <div class="tablewrap hx-ptable"><table class="hx-table"><thead><tr><th>사람</th><th class="num">위반 턴</th><th class="num">크레딧</th><th>어긴 규칙</th></tr></thead>

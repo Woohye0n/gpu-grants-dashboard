@@ -51,7 +51,7 @@ from __future__ import annotations
 import re
 
 USD_PER_CREDIT = 10.0
-PRICING_AS_OF = "2026-11-18"
+PRICING_AS_OF = "2026-12-15"
 PRICING_SOURCES = [
     "https://platform.claude.com/docs/en/about-claude/pricing",
     "https://developers.openai.com/api/docs/pricing",
@@ -110,6 +110,10 @@ DEFAULT_MODELS = {
     # long_context 가 없는 모델은 272K 초과 요청의 단가를 확인하지 못했다는 뜻이다.
     # 그 경우 표준가로 짐작하지 않고 미등록으로 둔다.
     # GPT-6.2: Flex 는 표에 없다. Ultrafast 는 2027-02-28 까지 프로모션 ×3, 2027-03-01 부터 ×6.
+    # GPT-6.3 Astra: 6.2 Astra 와 같은 단가. Fast ×2, 장문맥 $16/$60. Flex·Ultrafast 는 표에 없다.
+    "gpt-6.3-astra": {"family": "openai", "in": 8,   "out": 40,  "cr": 0.40, "cw": 10,
+                      "speed": {"standard": 1.0, "fast": 2.0},
+                      "long_context": {"in": 2.0, "cr": 2.0, "cw": 2.0, "out": 1.5}},
     "gpt-6.2-astra": {"family": "openai", "in": 8,   "out": 40,  "cr": 0.40, "cw": 10,
                       "speed": {"standard": 1.0, "fast": 2.0, "ultrafast": 3.0},
                       "long_context": {"in": 2.0, "cr": 2.0, "cw": 2.0, "out": 1.5}},
@@ -131,7 +135,8 @@ DEFAULT_MODELS = {
     "gpt-6-luna":    {"family": "openai", "in": 0.1, "out": 0.5, "cr": 0.01, "cw": 0.125,
                       "speed": {"standard": 1.0, "fast": 2.0, "flex": 0.5},
                       "long_context": {"in": 2.0, "cr": 2.0, "cw": 2.0, "out": 1.5}},
-    # 문서상 프로모션가이며 "available until November 30, 2026". 그 뒤 단가는 아직 공개되지 않았다.
+    # 2026-11-30 까지의 프로모션가. 12-01 부터 표준가는 $5/$30(캐시 $0.50)이지만, 이 모델 사용은
+    # 거의 전부 프로모션 기간(~12-02)이라 실제로 적용되던 프로모션가를 유지한다.
     "gpt-5.6-sol":   {"family": "openai", "in": 4,   "out": 20,  "cr": 0.40, "cw": 5,
                       "speed": {"standard": 1.0, "fast": 2.0, "flex": 0.5},
                       "long_context": {"in": 2.0, "cr": 2.0, "cw": 2.0, "out": 1.5}},
