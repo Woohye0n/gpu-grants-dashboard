@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-20 09:11",
+ "saved_at": "2026-12-21 09:13",
  "rows": [
   {
    "source": "aica_gj_kr",
@@ -279,88 +279,22 @@
    "program": "인공지능산업융합사업단(AICA)",
    "url": "https://www.aica-gj.kr/sub.php?PID=0201&page=3&category=&searchText=&searchType=&action=Read&idx=2843",
    "posted": "2026-05-20",
-   "apply_start": "2026-05-20",
-   "apply_end": "2025-06-10T14:00",
+   "apply_start": null,
+   "apply_end": null,
    "closed_hint": false,
    "audience": "user",
-   "gpu_models": [
-    "T4",
-    "A100",
-    "H100",
-    "Bow(IPU)"
-   ],
+   "gpu_models": [],
    "unknown_models": [],
-   "gpu_specs": [
-    {
-     "model": "T4",
-     "qty": "8장",
-     "qty_tokens": "8장",
-     "vram": "",
-     "line": "T4 T4*8장"
-    },
-    {
-     "model": "A100",
-     "qty": "4장",
-     "qty_tokens": "4장",
-     "vram": "",
-     "line": "A100*4장"
-    },
-    {
-     "model": "A100",
-     "qty": "8장",
-     "qty_tokens": "8장",
-     "vram": "",
-     "line": "A100*8장"
-    },
-    {
-     "model": "H100",
-     "qty": "1장",
-     "qty_tokens": "1장",
-     "vram": "",
-     "line": "1트랙 H100*1장"
-    },
-    {
-     "model": "H100",
-     "qty": "4장",
-     "qty_tokens": "4장",
-     "vram": "",
-     "line": "H100 H100*4장"
-    },
-    {
-     "model": "Bow(IPU)",
-     "qty": "8장",
-     "qty_tokens": "8장",
-     "vram": "",
-     "line": "BOW BOW*8장"
-    }
-   ],
+   "gpu_specs": [],
    "scale": [],
-   "cost": [
-    {
-     "audience": "",
-     "text": "자원별자부담금기준: H100(40만원/1장), HPC(40만원/1장)"
-    },
-    {
-     "audience": "",
-     "text": "2트랙 HPC (1~6PF) 1PF 기준 640만원/월 320만원/월 최대 6PF"
-    },
-    {
-     "audience": "",
-     "text": "3트랙 H100*2 (134TF) 80만원/월 40만원/월"
-    }
-   ],
+   "cost": [],
    "usage_period": {
-    "text": "o (지원기간) ’26. 7. ~ ’26. 12. ※ 트랙별종료기간상이",
+    "text": "",
     "start": null,
     "end": null
    },
-   "summary": "인공지능산업융합사업단(AICA)에서는 AI데이터센터에서 확보한 컴퓨팅자원을 활용할 이용자 모집을 추진하오니 관심있는 분들의 많은 지원 바랍니다.",
-   "attachments": [
-    {
-     "name": "1. [공고문] 2026년 AI 데이터센터 서비스 하반기 이용자 정기모집 공고문.pdf",
-     "url": "https://www.aica-gj.kr/mod/board/boardDownload.php?fileIdx=2046&boardNo=business"
-    }
-   ]
+   "summary": "",
+   "attachments": []
   }
  ]
 }
