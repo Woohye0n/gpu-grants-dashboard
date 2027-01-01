@@ -51,7 +51,7 @@ from __future__ import annotations
 import re
 
 USD_PER_CREDIT = 10.0
-PRICING_AS_OF = "2026-12-15"
+PRICING_AS_OF = "2027-01-01"
 PRICING_SOURCES = [
     "https://platform.claude.com/docs/en/about-claude/pricing",
     "https://developers.openai.com/api/docs/pricing",
@@ -79,7 +79,7 @@ _CLAUDE_FAST = {"standard": 1.0, "fast": 2.0}
 _CLAUDE_STD = {"standard": 1.0}
 
 # $/1M 토큰. Anthropic 표는 5분/1시간 쓰기와 캐시 읽기를 모델별로 직접 적는다
-# (캐시 읽기 배수가 모델마다 다르다: 기본 ×0.1, Opus 5.5·Sonnet 5.5 ×0.05, Fable 5.1·5.2 ×0.025).
+# (캐시 읽기 배수가 모델마다 다르다: 기본 ×0.1, Opus 5.5·5.6·Sonnet 5.5·5.6 ×0.05, Fable 5.1·5.2 ×0.025).
 DEFAULT_MODELS = {
     # ---- Anthropic ------------------------------------------------------------
     # Fable 5.2 는 fast 가 있다($16/$80, ×2). Opus 4.8 의 fast 는 deprecated 지만 아직 과금표에 있다.
@@ -89,6 +89,7 @@ DEFAULT_MODELS = {
     "claude-mythos-5-1": {"family": "claude", "in": 10, "out": 50, "cr": 0.25, "cw5m": 12.5, "cw1h": 20, "speed": _CLAUDE_STD},
     "claude-fable-5":    {"family": "claude", "in": 10, "out": 50, "cr": 1.00, "cw5m": 12.5, "cw1h": 20, "speed": _CLAUDE_STD},
     "claude-mythos-5":   {"family": "claude", "in": 10, "out": 50, "cr": 1.00, "cw5m": 12.5, "cw1h": 20, "speed": _CLAUDE_STD},
+    "claude-opus-5-6":   {"family": "claude", "in": 4,  "out": 20, "cr": 0.20, "cw5m": 5,    "cw1h": 8,  "speed": _CLAUDE_FAST},
     "claude-opus-5-5":   {"family": "claude", "in": 4,  "out": 20, "cr": 0.20, "cw5m": 5,    "cw1h": 8,  "speed": _CLAUDE_FAST},
     "claude-opus-5":     {"family": "claude", "in": 5,  "out": 25, "cr": 0.50, "cw5m": 6.25, "cw1h": 10, "speed": _CLAUDE_FAST},
     "claude-opus-4-8":   {"family": "claude", "in": 5,  "out": 25, "cr": 0.50, "cw5m": 6.25, "cw1h": 10, "speed": _CLAUDE_FAST},
@@ -96,6 +97,7 @@ DEFAULT_MODELS = {
     # Opus 4.6 은 speed=fast 를 받아도 표준 속도·표준 단가로 처리된다.
     "claude-opus-4-6":   {"family": "claude", "in": 5,  "out": 25, "cr": 0.50, "cw5m": 6.25, "cw1h": 10, "speed": {"standard": 1.0, "fast": 1.0}},
     "claude-opus-4-5":   {"family": "claude", "in": 5,  "out": 25, "cr": 0.50, "cw5m": 6.25, "cw1h": 10, "speed": _CLAUDE_STD},
+    "claude-sonnet-5-6": {"family": "claude", "in": 2,  "out": 10, "cr": 0.10, "cw5m": 2.5,  "cw1h": 4,  "speed": _CLAUDE_STD},
     "claude-sonnet-5-5": {"family": "claude", "in": 2,  "out": 10, "cr": 0.10, "cw5m": 2.5,  "cw1h": 4,  "speed": _CLAUDE_STD},
     "claude-sonnet-5":   {"family": "claude", "in": 2,  "out": 10, "cr": 0.20, "cw5m": 2.5,  "cw1h": 4,  "speed": _CLAUDE_STD},
     "claude-sonnet-4-6": {"family": "claude", "in": 3,  "out": 15, "cr": 0.30, "cw5m": 3.75, "cw1h": 6,  "speed": _CLAUDE_STD},
