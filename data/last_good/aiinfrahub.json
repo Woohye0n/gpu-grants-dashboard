@@ -1,6 +1,105 @@
 {
- "saved_at": "2026-12-31 09:10",
+ "saved_at": "2027-01-01 09:11",
  "rows": [
+  {
+   "source": "aiinfrahub",
+   "source_label": "국가 AI컴퓨팅자원 지원포털",
+   "org": "과기정통부·NIPA·KAIT",
+   "uid": "aiinfrahub-08",
+   "title": "「2027년 AI컴퓨팅 자원 운용지원 사업」 GPU 사용자 모집(27-1차) 공고",
+   "program": "「2027년 AI컴퓨팅 자원 운용지원 사업」",
+   "url": "https://aiinfrahub.kr/project/08",
+   "posted": "2026-12-31",
+   "apply_start": "2026-12-31T15:00",
+   "apply_end": "2027-01-31T15:00",
+   "closed_hint": false,
+   "audience": "user",
+   "gpu_models": [
+    "B300",
+    "B200",
+    "H200"
+   ],
+   "unknown_models": [],
+   "gpu_specs": [
+    {
+     "model": "H200",
+     "qty": "서버 10대",
+     "qty_tokens": "10대",
+     "vram": "",
+     "line": "H200 — 서버 10대"
+    },
+    {
+     "model": "H200",
+     "qty": "서버 2대",
+     "qty_tokens": "2대 / 1대",
+     "vram": "",
+     "line": "(예: H200 서버 2대 신청→B200 서버 1대 할당과 같이 동일 연산 성능을 갖는 타 기종 GPU로 배정 가능)"
+    },
+    {
+     "model": "B200",
+     "qty": "서버 1대",
+     "qty_tokens": "2대 / 1대",
+     "vram": "",
+     "line": "(예: H200 서버 2대 신청→B200 서버 1대 할당과 같이 동일 연산 성능을 갖는 타 기종 GPU로 배정 가능)"
+    },
+    {
+     "model": "B300",
+     "qty": "서버 93대(744장)",
+     "qty_tokens": "93대 / 744장",
+     "vram": "",
+     "line": "ㅇ 장기과제 트랙 : B300 서버 93대(744장) 이내"
+    },
+    {
+     "model": "B200",
+     "qty": "서버 150대(1,200장)",
+     "qty_tokens": "150대 / 1,200장",
+     "vram": "",
+     "line": "ㅇ 단기과제 트랙 : B200 서버 150대(1,200장), H200 서버 141대(1,128장) 이내"
+    },
+    {
+     "model": "B300",
+     "qty": "서버 2대(16장)~서버 16대(128장)",
+     "qty_tokens": "2대 / 16장 / 16대 / 128장",
+     "vram": "",
+     "line": "B300 서버 2대(16장)~서버 16대(128장)"
+    }
+   ],
+   "scale": [],
+   "cost": [
+    {
+     "audience": "학계·연구계",
+     "text": "무상, 단, 지원받은 자원을 활용한 연구결과를 공개하여야 함"
+    }
+   ],
+   "usage_period": {
+    "text": "지원기간 내에서 1개월 단위로 산정하여 신청 가능, 고정할당 방식으로 운영",
+    "start": null,
+    "end": null
+   },
+   "summary": "「2027년 AI컴퓨팅 자원 운용지원 사업」GPU 사용자 모집(27-1차) 공고",
+   "attachments": [
+    {
+     "name": "1. [공고문] 「2027년 AI 컴퓨팅 자원 운용지원 사업」 사용자 모집(27-1차).hwpx",
+     "url": "https://aiinfrahub.kr/api/attach/2031?fileName=1.%20%5B%EA%B3%B5%EA%B3%A0%EB%AC%B8%5D%20%E3%80%8C2027%EB%85%84%20AI%20%EC%BB%B4%ED%93%A8%ED%8C%85%20%EC%9E%90%EC%9B%90%20%EC%9A%B4%EC%9A%A9%EC%A7%80%EC%9B%90%20%EC%82%AC%EC%97%85%E3%80%8D%20%EC%82%AC%EC%9A%A9%EC%9E%90%20%EB%AA%A8%EC%A7%91%2827-1%EC%B0%A8%29.hwpx"
+    },
+    {
+     "name": "2. [공모안내서] 「2027년 AI 컴퓨팅 자원 운용지원 사업」 사용자 모집(27-1차).hwpx",
+     "url": "https://aiinfrahub.kr/api/attach/2032?fileName=2.%20%5B%EA%B3%B5%EB%AA%A8%EC%95%88%EB%82%B4%EC%84%9C%5D%20%E3%80%8C2027%EB%85%84%20AI%20%EC%BB%B4%ED%93%A8%ED%8C%85%20%EC%9E%90%EC%9B%90%20%EC%9A%B4%EC%9A%A9%EC%A7%80%EC%9B%90%20%EC%82%AC%EC%97%85%E3%80%8D%20%EC%82%AC%EC%9A%A9%EC%9E%90%20%EB%AA%A8%EC%A7%91%2827-1%EC%B0%A8%29.hwpx"
+    },
+    {
+     "name": "3. [사업수행계획서(양식)] 「2027년 AI 컴퓨팅 자원 운용지원 사업」 사용자 모집(27-1차).hwpx",
+     "url": "https://aiinfrahub.kr/api/attach/2033?fileName=3.%20%5B%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EA%B3%84%ED%9A%8D%EC%84%9C%28%EC%96%91%EC%8B%9D%29%5D%20%E3%80%8C2027%EB%85%84%20AI%20%EC%BB%B4%ED%93%A8%ED%8C%85%20%EC%9E%90%EC%9B%90%20%EC%9A%B4%EC%9A%A9%EC%A7%80%EC%9B%90%20%EC%82%AC%EC%97%85%E3%80%8D%20%EC%82%AC%EC%9A%A9%EC%9E%90%20%EB%AA%A8%EC%A7%91%2827-1%EC%B0%A8%29.hwpx"
+    },
+    {
+     "name": "4. [제출서류(양식)] 「2027년 AI 컴퓨팅 자원 운용지원 사업」 사용자 모집(27-1차).hwpx",
+     "url": "https://aiinfrahub.kr/api/attach/2034?fileName=4.%20%5B%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98%28%EC%96%91%EC%8B%9D%29%5D%20%E3%80%8C2027%EB%85%84%20AI%20%EC%BB%B4%ED%93%A8%ED%8C%85%20%EC%9E%90%EC%9B%90%20%EC%9A%B4%EC%9A%A9%EC%A7%80%EC%9B%90%20%EC%82%AC%EC%97%85%E3%80%8D%20%EC%82%AC%EC%9A%A9%EC%9E%90%20%EB%AA%A8%EC%A7%91%2827-1%EC%B0%A8%29.hwpx"
+    },
+    {
+     "name": "5. 관련 규정.zip",
+     "url": "https://aiinfrahub.kr/api/attach/2035?fileName=5.%20%EA%B4%80%EB%A0%A8%20%EA%B7%9C%EC%A0%95.zip"
+    }
+   ]
+  },
   {
    "source": "aiinfrahub",
    "source_label": "국가 AI컴퓨팅자원 지원포털",
